@@ -1,7 +1,7 @@
 # Студент: Зуйкова Юля
 # Группа: ИСП-1331
-# Ссылка на сайт: https://ivanpetrov.github.io
-# Ссылка на репозиторий: https://github.com/ivanpetrov/ivanpetrov.github.io
+# Ссылка на сайт:
+# Ссылка на репозиторий: https://github.com/yuliaaaa00-png/lhjfrjjmlkuhgc/edit/main/README.md
 
 # Технические параметры:
 ## - Главная страница: index.html (4.2 КБ)
